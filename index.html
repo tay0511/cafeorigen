@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Commissioner:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="./css/tablet.css" media="(min-width: 710px)">
+    <link rel="stylesheet" href="./css/desktop.css" media="(min-width: 970px)">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="./assets/imgs/coffeegrains.jpg" alt="Granos de café" class="header-background-image" fetchpriority="high" loading="eager">
+            <div class="title-container">
+                <span class="logo"></span><h1>Café Origen</h1>
+            </div>
+            <p class="subtitle">El mejor café de latinoamérica preparado para ti</p>
+            <div class="cacontainer">
+                <a href="#ubicacion"><button class="mainca">   
+                        Visítanos
+                    <span></span>    
+                </button></a>
+                <a href="#menu">
+                    <p class="secondca">Menú</p>
+                </a>
+            </div>    
+        </div>
+    </header>
+    <main>
+        <section class="description-container">
+            <div class="description-container__text description-container__text-desktop">
+                En <b>Café Origen</b>, creemos que cada taza cuenta una historia. <br><br> Por eso, trabajamos directamente con fincas familiares en Colombia. <br><br> Ven y prueba la diferencia.
+            </div>
+            <span class="description-container__img"></span>
+        </section>
+        <div id="menu"><p>  </p></div>
+        <section class="menu-container" >
+            <h2>Menú</h2>
+            <div class="product-carousel-container">
+                <div class="product-card">
+                    <span class="product-card__img1"></span>
+                    <h3>Amanecer Andino</h3>
+                    <div class="product-card__description">
+                        <ul>
+                            <b><li>Tipo: Latte Clásico</li></b>
+                            <li>Espresso colombiano suave con leche cremosa. Notas de chocolate y nuez.</li>
+                        </ul>
+                    </div>
+                    <div class="product-card__price">$4.50</div>
+                </div>
+                <div class="product-card">
+                    <span class="product-card__img2"></span>
+                    <h3>Corazón de la Sierra</h3>
+                    <div class="product-card__description">
+                        <ul>
+                            <b><li>Tipo: Café de Filtro (V60)</li></b>
+                            <li>Café de origen único. Taza limpia y brillante con acidez cítrica.</li>
+                        </ul>
+                    </div>
+                    <div class="product-card__price">$3.00</div>
+                </div>
+                <div class="product-card">
+                    <span class="product-card__img3"></span>
+                    <h3>Brisa de Caramelo</h3>
+                    <div class="product-card__description">
+                        <ul>
+                            <b><li>Tipo: Latte Saborizado</li></b>
+                            <li>Doble espresso, leche y sirope de caramelo salado hecho en casa.</li>
+                        </ul>
+                    </div>
+                    <div class="product-card__price">$6.00</div>
+                </div>
+            </div>
+        </section>
+        <section class="address-container" id="ubicacion">
+            <div class="address-container__description">
+                <h3>Ubicación y Horario</h3>
+                <p>Puerto Gaitán, Meta, Colombia</p>
+                <p>Lunes a viernes 08:00am - 06:00pm</p>
+            </div>
+            <div class="address-container__map">
+                <div class="address-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d202020.3604793391!2d-71.65886955303114!3d4.589252732952492!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2sve!4v1757870674218!5m2!1ses!2sve" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="ubicacion"></iframe>
+                </div>
+            </div> 
+        </section>       
+    </main>
+    <footer>
+        <div class="footer-container__icons">
+            <a href="https://www.instagram.com/"><span class="icon-instagram"></span></a>
+            <a href="https://www.facebook.com"><span class="icon-facebook"></span></a>
+        </div>
+        <p class="footer-container__copyright">© Copyright 2025 Café Origen. <br>Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
